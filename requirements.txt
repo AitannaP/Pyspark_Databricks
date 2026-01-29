@@ -1,0 +1,11 @@
+#requirements for Databricks
+#databricks.sdk
+
+#pyspark project
+pandas == 3.0
+numpy
+pyspark[pandas_on_spark]
+# pyspark.pandas
+# pyspark
+
+#run pip install -r requirements.txt
